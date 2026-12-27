@@ -5,7 +5,7 @@
 <h1 align="center">Citation Auto-Collection for Zotero</h1>
 
 [![Latest release](https://img.shields.io/github/v/release/BKBrooklyn/zotero-citation-auto-collection)](https://github.com/BKBrooklyn/zotero-citation-auto-collection/releases/latest)
-![Zotero compatibility](https://img.shields.io/badge/Zotero-7--10-CC2936)
+![Zotero compatibility](https://img.shields.io/badge/Zotero-7--11-CC2936)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **English** | [简体中文](docs/README.zh-CN.md)
@@ -36,7 +36,7 @@ The plugin also tracks multiple Word documents that share a target collection. A
 
 ## Requirements
 
-- Zotero 7–10
+- Zotero 7–11
 - Microsoft Word with the Zotero Word integration installed
 
 Version 1.0.2 was tested against Zotero 10.0.1 integration interfaces. The plugin uses internal Zotero integration methods, so a regression test is recommended after a major Zotero update.
